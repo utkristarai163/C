@@ -1,4 +1,4 @@
-//Simple calculator using function
+//Simple calculator using function(call by value)
 #include<stdio.h>
 float add(float,float);
 float sub(float,float);
@@ -13,8 +13,8 @@ void main()
 	scanf("%f %f",&a, &b);
 	printf("\n-----------------------MENU-----------------------\n");
 	printf("ADD--> 1\nSUB--> 2\nMULT--> 3\nDIV--> 4\nENTER CHOICE:");
-
 	scanf("%d",&op);
+
 	switch(op)
 
 	{
