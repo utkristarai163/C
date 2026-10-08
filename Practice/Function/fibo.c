@@ -1,5 +1,5 @@
 #include<stdio.h>
-int fibo(int);
+void fibo(int);
 int main()
 {
 	int n;
@@ -7,22 +7,21 @@ int main()
 	printf("Enter n:");
 	scanf("%d",&n);
 
-	printf("%d term of Fibonacci series is %d\n",n,fibo(n));
+	printf("%d term of Fibonacci series:\n",n);
+	fibo(n);
 
 	return 0;
 }
 
-int fibo(int n)
+void fibo(int n)
 {
 	int i,next,first=0,second=1;
 
-	for(i=1;i<n;i++)
+	for(i=0;i<n;i++)
 	{
 		printf("%d ",first);
 		next=first+second;
         	first=second;
     	    	second=next;
     	}
-
-	return second;
 }
