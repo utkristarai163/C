@@ -3,14 +3,14 @@
 #include<math.h>
 void main() 
 {
-    int a, b, result;
-    char op;
+  int a, b, result;
+  char op;
     
-    printf("Enter the expression:");
-    scanf("%d%c%d", &a, &op, &b);
+  printf("Enter the expression:");
+  scanf("%d%c%d", &a, &op, &b);
     
-    switch(op) 
-  {
+  switch(op) 
+ {
     case '+':
     printf("%d",result=a+b);
     break;
@@ -38,5 +38,5 @@ void main()
     default:
     printf("Invalid operation");
     break;
-                                        }
+  }
  }                                     
