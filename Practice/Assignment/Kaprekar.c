@@ -15,10 +15,10 @@ void main()
 
     	while(n!=0)
     	{  a[i]=n%10;
-           b[i]=a[i];
-           i++;
-	   n=n/10;
-        }
+         b[i]=a[i];
+         i++;
+	      n=n/10;
+      }
 
 	if(i>4 || a[0]==a[1] && a[1]==a[2] && a[2]==a[3] && a[3]==a[0])
 	{  printf("Invalid number\n\n");
