@@ -12,14 +12,15 @@ void main()
     temp=d1;
 
     printf("\n");
+
     for (i=1;i<=d;i++)
     {
         for (j=0;j<k;j++)
         printf("*");
 
-    printf("\n");
-    k++;
-                            }
+        printf("\n");
+        k++;
+    }
 
     printf("\n\n");
 
@@ -36,9 +37,10 @@ void main()
         for (j=0;j<k;j++)
         printf("*");
 
-    printf("\n");
-    k++;
-    d1--;                    }
+        printf("\n");
+        k++;
+        d1--;                    
+    }
 
     printf("\n\n");
 
@@ -55,7 +57,8 @@ void main()
         for (j=0;j<k;j++)
         printf("*");
 
-    printf("\n");
-    k=k+2;
-    d1--;                    }
+        printf("\n");
+        k=k+2;
+        d1--;                    
+    }
 }

@@ -17,9 +17,10 @@ void main()
         for (j=0;j<d1;j++) 
         printf("%d",i);
      
-    printf("\n");
-    k=k+1;
-    d1--;                    }  
+        printf("\n");
+        k=k+1;
+        d1--;                 
+    }  
     
     printf("\n\n");
     
@@ -34,7 +35,8 @@ void main()
         for (j=2;j<=d1;j++) 
         printf("%d",i);
      
-    printf("\n");
-    k=k+1;
-    d1=d1-2;                    }  
+        printf("\n");
+        k=k+1;
+        d1=d1-2;                    
+    }  
   }  

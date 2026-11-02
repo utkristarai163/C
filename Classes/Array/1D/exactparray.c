@@ -1,32 +1,47 @@
 //Program to count number of exact pairs in array
-#include<stdio.h>
-void main() 
+
+#include <stdio.h>
+
+int main()
 {
-    int a[20]={0}, i, n, sum=0,j, cnt1=0, cnt2=0;
-    float avg;
-    
-    printf("Enter n(<=20):");
+    int a[20], i, j, n, cnt, k;
+
+    printf("Enter n (<=20): ");
     scanf("%d", &n);
-    
-    printf("Enter any %d numbers:\n",n);
-    
-    for(i=0;i<n;i++) 
-    scanf("%d",&a[i]);
-   
-    for(i=0;i<n;i++)
+
+    if (n < 1 || n > 20)
     {
-        for(j=i;j<n;j++) 
-        { if(a[j]==a[i]) 
-          cnt1++;
-        }    
-        
-        if(cnt1==2) 
-       {printf("Exact pair of %d found\n", a[i]);
-        cnt2++;
-       }
-        cnt1=0;
+        printf("Invalid size");
+        return 0;
     }
-    
-    printf("%d perfect pairs found", cnt2);
-   
+
+    printf("Enter any %d numbers:\n", n);
+
+    for (i = 0; i < n; i++)
+        scanf("%d", &a[i]);
+
+    for (i = 0; i < n; i++)
+    {
+        for (k = 0; k < i; k++)
+        {
+            if (a[k] == a[i])
+                break;
+        }
+
+        if (k < i)
+            continue;
+
+        cnt = 0;
+
+        for (j = 0; j < n; j++)
+        {
+            if (a[j] == a[i])
+                cnt++;
+        }
+
+        if (cnt == 2)
+            printf("Exact pair of %d found\n", a[i]);
+    }
+
+    return 0;
 }

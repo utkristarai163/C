@@ -12,6 +12,7 @@ void main()
 
 	if (a==b)
 	printf("Equal\n");
+	
 	else
 	{
 		c=max(a,b);

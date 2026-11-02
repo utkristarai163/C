@@ -1,4 +1,4 @@
-  //Min,max,odd count,even count,sum and average of array using pointers only
+//Min,max,odd count,even count,sum and average of array using pointers only
 #include<stdio.h>
 int main()
 {

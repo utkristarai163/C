@@ -11,6 +11,6 @@ int num, ans, i;
     {    
         ans=num*i;
         printf("\n%d*%d=%d",num, i, ans);
-                                            }
+    }
                                             
 }        

@@ -11,7 +11,7 @@ int main()
         scanf("%d %d %d",&a,&b,&c);
         d=disc(a,b,c);
         printf("\nDiscriminant is %d\n",d);
-        return 0; 
+        return 0;
 }
 
 int disc(int x, int y, int z)

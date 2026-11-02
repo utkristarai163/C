@@ -4,7 +4,7 @@
 
 void main()
 {
-    char str[20]={'\0'},sub[20]={'\0'},subrev[20]={'\0'};
+    char str[200]={'\0'},sub[200]={'\0'},subrev[200]={'\0'};
     int  i,j,strl,k,l,n,temp,flag=0;
 
     printf("Enter main string:");
@@ -12,7 +12,7 @@ void main()
 
     strl=strlen(str);
 
-    for (n = 2; n <= strl; n++)
+    for (n=2;n<=strl;n++)
     {
 
         for(i=0;i<=strl-n;i++)
@@ -24,6 +24,7 @@ void main()
                 sub[k]=str[j];
                 k++;
             }
+
 
             sub[k]='\0';
 

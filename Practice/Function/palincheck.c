@@ -16,6 +16,8 @@ int main()
 
     else
     printf("Not palindrome\n");
+
+    return 0;
 }
 
 bool palin(char *fun_str)

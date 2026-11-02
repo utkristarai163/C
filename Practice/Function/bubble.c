@@ -1,9 +1,9 @@
 //Function to bubble sort
 #include<stdio.h>
-int bubble(int*);
+void bubble(int*);
 int n;
 
-void main()
+int main()
 {
     int a[20]={0},i;
     int *arr,*num;
@@ -24,10 +24,12 @@ void main()
     for(i=0;i<*num;i++)
     printf("%d ",*(arr+i));
 
-printf("\n");
+    printf("\n");
+
+    return 0;
 }
 
-int bubble(int *fun_arr)
+void bubble(int *fun_arr)
 {
     int i,j,temp;
     int *fun_num;
@@ -44,8 +46,6 @@ int bubble(int *fun_arr)
                 *(fun_arr+j)=*(fun_arr+j+1);
                 *(fun_arr+j+1)=temp;
             }
-
         }
     }
-
 }
