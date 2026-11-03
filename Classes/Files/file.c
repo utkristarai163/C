@@ -24,9 +24,7 @@ void main()
     fr=fopen("FILES/file1.txt","r");
 
     while(fgets(read,sizeof(read),fr)!=NULL)
-    {
-        printf("CONTENT OF THE FILE:\n%s",read);
-    }
+    printf("CONTENT OF THE FILE:\n%s",read);
 
     fclose(fr);
 
