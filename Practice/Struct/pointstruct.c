@@ -45,12 +45,7 @@ void display(int *num, struct student *fun_ptr)
 {
     int i;
 
+    printf("\n%-4s|%-10s|%s\n","ID","NAME","PERCENT");
     for(i=0;i<*num;i++)
-    {
-        printf("\n\n++++++++++++++++++++++++++++");
-        printf("\nDetails for student ID:%d",(fun_ptr+i)->id);
-        printf("\nName:%s",(fun_ptr+i)->name);
-        printf("\nPercentage:%.2f",(fun_ptr+i)->percentage);
-    }
-    printf("\n++++++++++++++++++++++++++++");
+    printf("%-4d|%-10s|%f\n",(fun_ptr+i)->id,(fun_ptr+i)->name,(fun_ptr+i)->percentage);
 }

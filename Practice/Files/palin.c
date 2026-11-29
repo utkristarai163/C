@@ -11,8 +11,8 @@ int main()
     int  choice;
     char text[200],append[200];
 
-    printf("==================================\n");
-    printf("Would you like to edit file?\n1-Rewrite\n2-Append\n3-None\n");
+    printf("======================FILE EDITOR======================\n");
+    printf("Would you like to edit file?\n1-View File\n2-Rewrite\n3-Append\n4-None\n");
     printf("Choice:");
     scanf("%d",&choice);
     getchar();
@@ -20,6 +20,21 @@ int main()
     switch(choice)
     {
        case 1:
+       view=fopen("FILES/file1.txt","r");
+
+       if(view==NULL)
+       {
+           printf("Error opening file.");
+           return 1;
+       }
+
+       printf("CURRENT FILE CONTENT:\n");
+       while(fgets(text,sizeof(text),view)!=NULL)
+       printf("%s",text);
+       fclose(view);
+       break;
+
+       case 2:
        edit=fopen("FILES/file1.txt","w");
 
        if(edit==NULL)
@@ -35,7 +50,7 @@ int main()
        fclose(edit);
        break;
 
-       case 2:
+       case 3:
        view=fopen("FILES/file1.txt","r");
 
        if(view==NULL)
@@ -44,8 +59,9 @@ int main()
            return 1;
        }
 
+       printf("CURRENT FILE CONTENT:\n");
        while(fgets(text,sizeof(text),view)!=NULL)
-       printf("CURRENT FILE CONTENT:\n%s",text);
+       printf("%s",text);
        fclose(view);
 
        printf("NOW ENTER DATA TO APPEND:\n");
@@ -64,7 +80,7 @@ int main()
        fclose(edit);
        break;
 
-       case 3:
+       case 4:
        break;
 
        default:

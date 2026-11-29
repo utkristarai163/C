@@ -13,8 +13,8 @@ void main()
 
     printf("Enter the data to be written:");
     //scanf("%s",data); can be used for single word
-    fgets(data,sizeof(data),stdin);
 
+    fgets(data,sizeof(data),stdin);
 
     if(fp!=NULL)
     fputs(data,fp);
@@ -34,9 +34,7 @@ void main()
     fa=fopen("FILES/file1.txt","a");
 
     if(fa!=NULL)
-    {
-        fputs(append,fa);
-    }
+    fputs(append,fa);
 
     fclose(fa);
 }
